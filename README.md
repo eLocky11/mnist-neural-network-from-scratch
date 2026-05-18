@@ -57,13 +57,13 @@ Main entry point of the project.
 
 It defines experiment parameters, loads the dataset, creates the neural network, and starts training.
 
-### `services/data_loader.py`
+### `src/services/data_loader.py`
 
 Loads and prepares the MNIST dataset.
 
 It converts the original dataset format into the format expected by the neural network implementation.
 
-### `networks/network1.py`
+### `src/networks/network1.py`
 
 Contains the first neural network implementation.
 
