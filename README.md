@@ -41,8 +41,8 @@ Model 3: Final / more advanced model from the book
 ## Project Structure
 
 ```text
+app.py
 src/
-├── app.py
 ├── data/
 │   └── mnist.pkl.gz
 ├── networks/
